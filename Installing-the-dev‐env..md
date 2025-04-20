@@ -36,3 +36,7 @@ Specify the path to create the Git clone and finish.<br>
 ![image](https://github.com/user-attachments/assets/dfc3a86a-80f0-40a4-bbfc-84d01c0e3ed4)<br>
 Let's have a beer here too.<br>
 ![image](https://github.com/user-attachments/assets/d8d811df-d990-435e-961f-75f0593b1d70)<br>
+After a while the clone will be completed.<br>
+![image](https://github.com/user-attachments/assets/862db21c-3a27-410c-bdc2-1fdaa362265f)<br>
+If it is not visible in the Project Explorer, restart e2studio.<br>
+![image](https://github.com/user-attachments/assets/7ba8ea31-da07-4e4a-b6c1-fa512b126c38)<br>
