@@ -48,3 +48,6 @@ Select the cloned project.<br>
 ![image](https://github.com/user-attachments/assets/7b31f595-44be-41bc-b1e2-dc7f85709298)<br>
 Select only "Firmware" and click Finish to finish.<br>
 ![image](https://github.com/user-attachments/assets/0976f435-8894-49dd-8991-cd5b3bfc0629)<br>
+## Toolchain specification.
+Since no toolchain is set by default, select GCC.<br>
+![image](https://github.com/user-attachments/assets/a0bdddfc-fbe1-4f0f-ae92-ee4f8c6e119f)<br>
