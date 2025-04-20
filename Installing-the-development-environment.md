@@ -8,3 +8,5 @@ Register or log in if necessary<br>
 ![image](https://github.com/user-attachments/assets/2b621d45-e5b7-44b9-b6ea-3ba9a2d96093)<br>
 Once the download starts, grab a schnitzel and a beer.<br>
 ![image](https://github.com/user-attachments/assets/ef341266-ef75-44c3-8b1f-7eaf68d42ab9)<br>
+All you have to do is install it<br>
+![image](https://github.com/user-attachments/assets/5b30e693-ee6e-4ffc-8512-799c391c3c03)<br>
