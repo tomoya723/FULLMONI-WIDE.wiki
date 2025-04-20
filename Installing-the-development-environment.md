@@ -10,3 +10,6 @@ Once the download starts, grab a schnitzel and a beer.<br>
 ![image](https://github.com/user-attachments/assets/ef341266-ef75-44c3-8b1f-7eaf68d42ab9)<br>
 All you have to do is install it<br>
 ![image](https://github.com/user-attachments/assets/5b30e693-ee6e-4ffc-8512-799c391c3c03)<br>
+Choose something normal<br>
+![image](https://github.com/user-attachments/assets/a02a6c79-12ab-483b-90ba-86ff2bef8503)<br>
+![image](https://github.com/user-attachments/assets/2313a8b5-07aa-4a0a-a6fa-c94bfb488492)<br>
