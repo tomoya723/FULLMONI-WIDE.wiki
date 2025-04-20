@@ -23,4 +23,8 @@ Then just click appropriately and you're done.<br>
 Specify the workspace location.<br>
 However, this does not matter as you will specify the GIT clone later.<br>
 ![image](https://github.com/user-attachments/assets/66ba9eca-6630-48eb-afd6-1b0730a49800)<br>
+Open the Git perspective.<br>
+![image](https://github.com/user-attachments/assets/1518335b-edf2-4767-81f9-772101720aa5)
+![image](https://github.com/user-attachments/assets/a3e4baec-2a39-4fee-b390-56bd6acdb96a)
+
 
