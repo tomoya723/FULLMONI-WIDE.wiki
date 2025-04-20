@@ -5,3 +5,4 @@ Select RX<br>
 Click on the latest installer to download it<br>
 ![image](https://github.com/user-attachments/assets/43d5448b-4489-46f6-86a2-7dffb33da6f2)<br>
 Register or log in if necessary<br>
+![image](https://github.com/user-attachments/assets/2b621d45-e5b7-44b9-b6ea-3ba9a2d96093)<br>
