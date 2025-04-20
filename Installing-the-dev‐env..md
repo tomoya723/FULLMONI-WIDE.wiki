@@ -42,3 +42,9 @@ After a while the clone will be completed.<br>
 From the Project Explorer, select Import Project.<br>
 Select Git → Projects from Git (with smart import)<br>
 ![image](https://github.com/user-attachments/assets/be82e699-0718-4f4b-9c8d-65e66969497d)<br>
+Select "Existing local repository".<br>
+![image](https://github.com/user-attachments/assets/d1aa851e-c1a6-4ffe-b2bc-6903502bdb7e)<br>
+Select the cloned project.<br>
+![image](https://github.com/user-attachments/assets/7b31f595-44be-41bc-b1e2-dc7f85709298)<br>
+Select only "Firmware" and click Finish to finish.<br>
+![image](https://github.com/user-attachments/assets/0976f435-8894-49dd-8991-cd5b3bfc0629)<br>
