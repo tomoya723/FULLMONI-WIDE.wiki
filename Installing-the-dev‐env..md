@@ -19,4 +19,8 @@ In addition to the base selection, add "QE for Display".<br>
 FULLMONI_WIDE uses this middleware to implement its functions.<br>
 ![image](https://github.com/user-attachments/assets/fe72c66d-a35e-455d-9389-2fa3ece08ad8)<br>
 Then just click appropriately and you're done.<br>
+## Initial settings
+Specify the workspace location.<br>
+However, this does not matter as you will specify the GIT clone later.<br>
+![image](https://github.com/user-attachments/assets/66ba9eca-6630-48eb-afd6-1b0730a49800)<br>
 
