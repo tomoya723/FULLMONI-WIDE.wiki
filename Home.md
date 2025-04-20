@@ -2,7 +2,14 @@ Welcome to the FULLMONI-WIDE wiki!<br>
 
 # Purpose of development.
 ## Redeveloping Auto Parts for Beloved Car
-私たちが愛する自動車は古くなります。<br>
-古いものは使っているうちに壊れて、修理する。<br>
-また壊れて、修理する。<br>
-部品の絶版を、愛車の寿命にしたくない。<br>
+私たちが愛する自動車は古くなります<br>
+古いものは使っているうちに壊れて　修理する<br>
+また壊れて　修理する<br>
+部品の絶版を　愛車の寿命にしたくない<br>
+最新技術を使って車を生かす開発をする<br>
+## Simple is awesome
+ゴテゴテする後付けの追加メータを好まない<br>
+もともとこうであったかのような　自然な佇まいを好む<br>
+## Functionally beautiful
+最も機能的であることが全て<br>
+それが美観に宿る<br>
