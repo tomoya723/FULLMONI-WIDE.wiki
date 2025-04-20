@@ -15,6 +15,7 @@ Choose something normal.<br>
 ![image](https://github.com/user-attachments/assets/2313a8b5-07aa-4a0a-a6fa-c94bfb488492)<br>
 Select RX, which is the FULLMONIWIDE MCU.<br>
 ![image](https://github.com/user-attachments/assets/645d3c86-0140-4cc9-bf72-e3c277c80a9a)<br>
-In addition to the base selection, add "QE for Display".
-![image](https://github.com/user-attachments/assets/fe72c66d-a35e-455d-9389-2fa3ece08ad8)
+In addition to the base selection, add "QE for Display".<br>
+FULLMONI_WIDE uses this middleware to implement its functions.<br>
+![image](https://github.com/user-attachments/assets/fe72c66d-a35e-455d-9389-2fa3ece08ad8)<br>
 
