@@ -28,4 +28,5 @@ Open the Git perspective.<br>
 ![image](https://github.com/user-attachments/assets/a3e4baec-2a39-4fee-b390-56bd6acdb96a)<br>
 Select "Clone a Git repository"<br>
 ![image](https://github.com/user-attachments/assets/ce432f91-3e54-40ac-9298-746afaa039dc)<br>
-
+Specify "https://github.com/tomoya723/FULLMONI-WIDE" as the source.<br>
+![image](https://github.com/user-attachments/assets/d5fb97cb-0341-455c-bb06-bf783a711522)<br>
