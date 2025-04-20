@@ -34,3 +34,5 @@ Select the branch you need (usually all is fine).<br>
 ![image](https://github.com/user-attachments/assets/8f40c090-eec6-4080-abca-643dc473bde2)<br>
 Specify the path to create the Git clone and finish.<br>
 ![image](https://github.com/user-attachments/assets/dfc3a86a-80f0-40a4-bbfc-84d01c0e3ed4)<br>
+Let's have a beer here too.<br>
+![image](https://github.com/user-attachments/assets/d8d811df-d990-435e-961f-75f0593b1d70)<br>
