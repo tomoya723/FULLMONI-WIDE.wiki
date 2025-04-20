@@ -8,6 +8,10 @@ The IDE is Renesas e2studio and the compiler is GCC-RX.<br>
 The LCD is driven using QE for Display/emWin,<br>
 and the screen design can be freely done using AppWizard.<br>
 <br>
+## Links
+https://www.renesas.com/ja/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus?srsltid=AfmBOorfr-hk9cY4muQLhZMQnLPVOjarjW0BqZRlwwi5KvRkIfNNztFH
+https://www.segger.com/products/user-interface/emwin/
+
 ## renesas e2stuio download.
 https://www.renesas.com/ja/software-tool/e-studio?srsltid=AfmBOopXd3Uk4rsWwI0UJHkKNc-dlK4t37bfmkhZGxnZqnJl6XQhrSaW<br>
 Select RX<br>
