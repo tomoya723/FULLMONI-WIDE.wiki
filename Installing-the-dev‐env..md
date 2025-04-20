@@ -32,3 +32,5 @@ Specify "https://github.com/tomoya723/FULLMONI-WIDE" as the source.<br>
 ![image](https://github.com/user-attachments/assets/d5fb97cb-0341-455c-bb06-bf783a711522)<br>
 Select the branch you need (usually all is fine).<br>
 ![image](https://github.com/user-attachments/assets/8f40c090-eec6-4080-abca-643dc473bde2)<br>
+Specify the path to create the Git clone and finish.<br>
+![image](https://github.com/user-attachments/assets/dfc3a86a-80f0-40a4-bbfc-84d01c0e3ed4)<br>
