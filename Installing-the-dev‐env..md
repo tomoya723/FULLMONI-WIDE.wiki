@@ -1,4 +1,5 @@
-## renesas e2stuio download.
+## What is the development environment?
+![image](https://github.com/user-attachments/assets/91cb3f70-4696-4ecb-8811-c9fd1398a2ef)<br>
 This project uses the Renesas RX MCU.<br>
 The IDE is Renesas e2studio and the compiler is GCC-RX.<br>
 The LCD is driven using QE for Display/emWin,<br>
