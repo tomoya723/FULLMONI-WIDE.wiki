@@ -2,7 +2,7 @@ Welcome to the FULLMONI-WIDE wiki!<br>
 
 # Purpose of development.
 - [x] <u><b>Redeveloping Auto Parts for Beloved Car</b></u><br>
-      私たちが愛する自動車は古くなります<br>
+      私たちが愛する自動車は古くなる<br>
       古いものは使っているうちに壊れて　修理する<br>
       また壊れて　修理する<br>
       <br>
