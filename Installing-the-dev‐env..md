@@ -49,5 +49,5 @@ Select the cloned project.<br>
 Select only "Firmware" and click Finish to finish.<br>
 ![image](https://github.com/user-attachments/assets/0976f435-8894-49dd-8991-cd5b3bfc0629)<br>
 ## Toolchain specification.
-Since no toolchain is set by default, select GCC.<br>
-![image](https://github.com/user-attachments/assets/a0bdddfc-fbe1-4f0f-ae92-ee4f8c6e119f)<br>
+Since no toolchain is set by default, select GCC for Renesas RX.<br>
+![image](https://github.com/user-attachments/assets/d5d804b8-a4e1-4e00-a3fa-b82e5a9ef767)<br>
