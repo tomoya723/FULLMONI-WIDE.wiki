@@ -38,5 +38,7 @@ Let's have a beer here too.<br>
 ![image](https://github.com/user-attachments/assets/d8d811df-d990-435e-961f-75f0593b1d70)<br>
 After a while the clone will be completed.<br>
 ![image](https://github.com/user-attachments/assets/862db21c-3a27-410c-bdc2-1fdaa362265f)<br>
-If it is not visible in the Project Explorer, restart e2studio.<br>
-![image](https://github.com/user-attachments/assets/7ba8ea31-da07-4e4a-b6c1-fa512b126c38)<br>
+## import into project.
+From the Project Explorer, select Import Project.<br>
+Select Git → Projects from Git (with smart import)<br>
+![image](https://github.com/user-attachments/assets/be82e699-0718-4f4b-9c8d-65e66969497d)<br>
