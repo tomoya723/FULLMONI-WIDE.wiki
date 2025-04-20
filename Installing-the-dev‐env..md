@@ -12,8 +12,8 @@ and the screen design can be freely done using AppWizard.<br>
 [Renesas e2studio](https://www.renesas.com/ja/software-tool/e-studio?srsltid=AfmBOorsmU64D5qFvDcxwOhzV2m4uL9meJKYd1iqpxThIiSabg37uNHX)<br>
 [Renesas RX](https://www.renesas.com/ja/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus?srsltid=AfmBOorfr-hk9cY4muQLhZMQnLPVOjarjW0BqZRlwwi5KvRkIfNNztFH)<br>
 [Renesas RX72N](https://www.renesas.com/ja/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/rx72n-rx-family-flagship-32-bit-microcontroller-highest-performance)<br>
-[QE for Display](https://www.renesas.com/ja/software-tool/qe-display-development-assistance-tool-display-applications?srsltid=AfmBOop8_RXoUXdxGVcInGH9kykT-_rEs79X88S92Pmbx9xkmhtf0PGG#downloads)<br>
-[emWin](https://www.segger.com/products/user-interface/emwin/)<br>
+[Renesas QE for Display](https://www.renesas.com/ja/software-tool/qe-display-development-assistance-tool-display-applications?srsltid=AfmBOop8_RXoUXdxGVcInGH9kykT-_rEs79X88S92Pmbx9xkmhtf0PGG#downloads)<br>
+[SEGGER emWin](https://www.segger.com/products/user-interface/emwin/)<br>
 <br>
 ## renesas e2stuio download.
 https://www.renesas.com/ja/software-tool/e-studio?srsltid=AfmBOopXd3Uk4rsWwI0UJHkKNc-dlK4t37bfmkhZGxnZqnJl6XQhrSaW<br>
