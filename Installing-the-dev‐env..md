@@ -1,4 +1,10 @@
 ## renesas e2stuio download.
+This project uses the Renesas RX MCU.<br>
+The IDE is Renesas e2studio and the compiler is GCC-RX.<br>
+The LCD is driven using QE for Display/emWin,<br>
+and the screen design can be freely done using AppWizard.<br>
+<br>
+## renesas e2stuio download.
 https://www.renesas.com/ja/software-tool/e-studio?srsltid=AfmBOopXd3Uk4rsWwI0UJHkKNc-dlK4t37bfmkhZGxnZqnJl6XQhrSaW<br>
 Select RX<br>
 ![image](https://github.com/user-attachments/assets/93340966-6804-45aa-a721-d0559f3d68e6)<br>
