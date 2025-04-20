@@ -1,6 +1,6 @@
 ## What is the development environment?
 ![image](https://github.com/user-attachments/assets/91cb3f70-4696-4ecb-8811-c9fd1398a2ef)
-![image](https://github.com/user-attachments/assets/f97099b0-c13a-46df-b10f-4f4e921967a9)
+![image](https://github.com/user-attachments/assets/ad4a006d-a868-41f5-ac9d-c145d3a816f6)
 <br>
 This project uses the Renesas RX MCU.<br>
 The IDE is Renesas e2studio and the compiler is GCC-RX.<br>
