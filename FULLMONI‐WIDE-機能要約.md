@@ -100,7 +100,7 @@
 
 **参考:** Smart Configurator設定およびソースコードより各モジュールの割込みレベルや設定項目を確認した（例：CAN0/1割込みレベル=2[7]、GLCDC割込みレベル=5[10]など）。DMAは本実装で使用しておらず、各モジュールは割込みまたはポーリングで動作させている。各機能とコードの対応関係は上記に示した通りである。
 
-[1] [6] [7] [8] [10] FULLMONI_WIDE_official.scfg
+[1] [6] [7] [8] [10] [FULLMONI_WIDE_official.scfg](https://github.com/tomoya723/FULLMONI-WIDE/blob/bd9444c9333d898e09c2bc9773a72deb23d67e7c/Firmware/FULLMONI_WIDE_official.scfg)
 
 **https:** //github.com/tomoya723/FULLMONI-WIDE/blob/bd9444c9333d898e09c2bc9773a72deb23d67e7c/Firmware/FULLMONI_WIDE_official.scfg
 
