@@ -1,2 +1,2 @@
 # MainBoard
-<img width="1851" height="608" alt="image" src="https://github.com/user-attachments/assets/bf81d6d8-5b76-4945-ac35-8d2f0a5afccf" />
+<img width="1836" height="571" alt="image" src="https://github.com/user-attachments/assets/550b44cf-b4a8-469b-a227-10ff8f4eb3a6" />
